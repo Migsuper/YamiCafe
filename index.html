@@ -19,6 +19,12 @@
 .sheet-layer{position:absolute;inset:0;z-index:5;display:flex;align-items:flex-end;background:#17281e60;animation:fade-in .18s ease both}@keyframes fade-in{from{opacity:0}to{opacity:1}}.sheet-layer[hidden],.bottom[hidden]{display:none}.sheet{background:var(--paper);width:100%;max-height:90%;overflow:auto;overscroll-behavior:contain;padding:10px 20px 23px;border-radius:24px 24px 0 0;box-shadow:0 -10px 38px #18251b2a;animation:slide-up .25s cubic-bezier(.2,.75,.27,1) both}@keyframes slide-up{from{transform:translateY(100%)}to{transform:none}}.handle{margin:0 auto 10px;width:35px;height:4px;border-radius:20px;background:#aebcae}.sheet-header{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}.sheet-header h2{font-size:1.45rem}.sheet .circle{width:36px;height:36px}.sheet .circle .icon{width:18px;height:18px}.sheet-copy{font-size:.84rem;line-height:1.5;color:var(--muted);margin:0 0 15px}.cart-list{display:grid;gap:8px;margin:0 0 10px}.cart-row{background:var(--white);border-radius:13px;padding:8px;display:flex;align-items:center;gap:8px}.cart-row img{width:48px;height:46px;border-radius:8px}.cart-row .cart-info{flex:1;min-width:0}.cart-info strong{display:block;font-size:.77rem}.cart-info small{color:var(--muted)}.quantity{display:flex;align-items:center;gap:5px;font-size:.8rem}.quantity button{width:34px;height:34px;display:grid;place-items:center;background:var(--soft);color:var(--brand);border-radius:50%}.quantity .icon{width:15px;height:15px}.total{display:flex;justify-content:space-between;margin:13px 0;font-size:.91rem}.sheet .note{margin:0 0 10px}.select-row{width:100%;border-radius:11px;background:var(--white);text-align:left;margin-bottom:7px;padding:12px;display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:45px;font-size:.84rem}.select-row[aria-pressed="true"]{background:var(--soft)}.order-card{background:var(--white);border-radius:13px;padding:12px;margin-bottom:9px}.order-card strong{display:block;margin-bottom:4px;font-size:.85rem}.order-card p{font-size:.75rem;color:var(--muted);line-height:1.5}.toggle-control{padding:14px 12px;background:var(--white);border-radius:12px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.84rem}.toggle-control input{width:18px;height:18px;accent-color:var(--brand)}.toast{pointer-events:none;position:absolute;z-index:6;left:15px;right:15px;bottom:77px;transition:opacity .18s,transform .18s;opacity:0;transform:translateY(8px);background:#263e2e;color:white;border-radius:14px;padding:11px 13px;display:flex;align-items:center;gap:8px;font-size:.79rem;box-shadow:0 5px 18px #25382d24}.toast:empty{visibility:hidden}.toast.show{visibility:visible;opacity:1;transform:none}.toast .icon{width:17px;height:17px}.phone.auth .toast,.phone.sheet-open .toast{bottom:16px}
 @media(max-width:780px){.intro{display:none}}@media(max-width:520px){.stage{padding:0;display:block;background:var(--paper)}.presentation{display:block}.phone{border:0;border-radius:0;box-shadow:none;width:100%;min-height:0;height:100dvh}.status{padding-inline:20px}.screen{padding-inline:18px}.gesture{height:max(15px,env(safe-area-inset-bottom))}}@media(max-width:350px){.screen{padding-inline:13px}.hero-copy{padding:12px}.hero h2{font-size:1.35rem}.chip{padding-inline:5px;font-size:.66rem}.status{padding-inline:14px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.coffee-card{width:100%;display:grid;grid-template-columns:42px minmax(0,1fr) auto;align-items:center;gap:11px;margin:14px 0;background:#e7ecdd;border:1px solid #d9e1ce;border-radius:17px;padding:11px;text-align:left;color:var(--brand-dark)}
+.coffee-card:hover{background:#dee7d3;border-color:#b9cbb0}.coffee-card-mark{display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:var(--brand);color:white}.coffee-card-mark .icon{width:22px;height:22px}.coffee-card strong,.coffee-card small{display:block}.coffee-card strong{font-size:.91rem;letter-spacing:-.025em}.coffee-card small{margin-top:3px;font-size:.71rem;color:#4c5e50}.coffee-card-arrow{width:27px;height:27px;border-radius:50%;display:grid;place-items:center;background:#f4f7ee}.coffee-card-arrow .icon{width:15px;height:15px}
+.sheet.coffee-sheet{display:flex;flex-direction:column;overflow:hidden;padding-bottom:max(16px,env(safe-area-inset-bottom))}.coffee-sheet .handle,.coffee-sheet .sheet-header,.coffee-intro{flex:none}.coffee-intro{margin-bottom:9px}.coffee-form{min-height:0;display:flex;flex-direction:column}.coffee-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 10px;overflow:auto;overscroll-behavior:contain;padding:7px 4px;scroll-padding:5px;margin-inline:-4px}.coffee-field{display:block;min-width:0;margin:0;padding:0;border:0}.coffee-field legend,.coffee-field>span{display:block;font-size:.76rem;font-weight:730;margin-bottom:5px}.coffee-field legend{padding:0}.coffee-field select{width:100%;min-height:43px;padding:9px 6px;border:1px solid var(--line);border-radius:11px;color:var(--ink);background:var(--white);font:inherit;font-size:.78rem}.coffee-field select:focus-visible,.coffee-extra input:focus-visible{outline:2px solid #60814f;outline-offset:2px}
+.coffee-segments{display:flex;gap:4px;background:var(--pill);border-radius:12px;padding:3px}.coffee-segments label{position:relative;min-width:0;flex:1;cursor:pointer}.coffee-segments span{display:grid;place-items:center;min-height:37px;border-radius:9px;font-size:.73rem;line-height:1.1;text-align:center;color:#47554a}.coffee-segments input:checked+span{background:var(--brand);color:white;font-weight:730}.coffee-segments input:focus-visible+span{outline:2px solid #60814f;outline-offset:2px}
+.coffee-extra{min-height:43px;display:flex;justify-content:space-between;align-items:center;gap:5px;padding:7px 9px;border:1px solid var(--line);border-radius:11px;background:var(--white);font-size:.73rem;cursor:pointer}.coffee-extra input{width:17px;height:17px;margin:0;flex:none;accent-color:var(--brand)}.coffee-footer{flex:none;border-top:1px solid var(--line);padding-top:11px;margin-top:6px}.coffee-footer .total{margin:0 0 8px}.coffee-footer .primary{justify-content:center}.cart-coffee{flex:none;width:48px;height:46px;border-radius:8px;display:grid;place-items:center;color:var(--brand);background:var(--soft)}.cart-info .cart-recipe{display:block;line-height:1.35;margin-block:2px;font-size:.68rem}
+@media(max-width:350px){.coffee-sheet{padding-inline:14px}.coffee-fields{gap:10px 7px}.coffee-card{gap:8px}}
 </style>
 </head>
 <body>
@@ -47,7 +53,7 @@ const icon=n=>`<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">${drawin
 const products=[{id:'latte',name:'Honey oat latte',detail:'Smooth & naturally sweet',category:'Coffee',cents:550},{id:'croissant',name:'Pistachio croissant',detail:'Flaky, nutty, freshly baked',category:'Bakery',cents:450},{id:'iced',name:'Iced oat latte',detail:'Cold, smooth & mellow',category:'Coffee',cents:550},{id:'matcha',name:'Iced matcha latte',detail:'Earthy, creamy & refreshing',category:'Matcha',cents:575}];
 const pages=['home','menu','rewards','profile','login','signup'];
 const nav=[['home','Home','home'],['menu','Menu','menu'],['rewards','Rewards','gift'],['profile','Profile','user']];
-const state={page:'home',homeFilter:'For you',category:'All',query:'',cart:{},points:240,profile:{name:'Miguel Yamio',email:'alex@example.com'},orders:[],location:'Las Piñas',notifications:false};
+const state={page:'home',homeFilter:'For you',category:'All',query:'',cart:{},customDrinks:{},points:240,profile:{name:'Miguel Yamio',email:'alex@example.com'},orders:[],location:'Las Piñas',notifications:false};
 const viewport=document.querySelector('#viewport'),bottom=document.querySelector('#bottom'),phone=document.querySelector('#phone'),layer=document.querySelector('#sheet-layer'),sheet=document.querySelector('#sheet'),toast=document.querySelector('#toast');
 document.querySelector('#brand-icon').innerHTML=icon('coffee');document.querySelector('#status-icons').innerHTML=['signal','wifi','battery'].map(icon).join('');
 let modal=null,returnFocus=null,toastTimer;
@@ -62,13 +68,14 @@ const heading=(title,subtitle,extra='')=>`<header class="topline"><div><h1 tabin
 const chips=(values,selected,scope)=>`<div class="chips" aria-label="${scope==='menu'?'Menu':'Home'} categories">${values.map(value=>`<button type="button" class="chip" data-filter="${value}" data-scope="${scope}" aria-pressed="${value===selected}">${value}</button>`).join('')}</div>`;
 const productCard=p=>`<article class="product"><figure>${itemImage(p.id)}</figure><div class="product-details"><h3>${p.name}</h3><p>${p.detail}</p><div class="product-foot"><strong>${money(p.cents)}</strong><button type="button" class="add" data-add="${p.id}" aria-label="Add ${p.name} to bag">${icon('plus')}</button></div></div></article>`;
 const grid=items=>items.length?`<div class="grid">${items.map(productCard).join('')}</div>`:`<div class="empty">No matches. Try another search or category.</div>`;
+const coffeeCard=()=>`<button type="button" class="coffee-card" data-action="coffee"><span class="coffee-card-mark">${icon('coffee')}</span><span><strong>Make your own coffee</strong><small>From ${money(coffeeBasePrice)} · Customize your cup</small></span><span class="coffee-card-arrow">${icon('arrow')}</span></button>`;
 function homeResults(){return grid(state.homeFilter==='For you'?products.slice(0,2):products.filter(p=>p.category===state.homeFilter));}
 function home(){return `<div class="home-top"><button type="button" class="location" data-action="location">${icon('pin')}<span><small>PICK UP AT</small><strong>${state.location}</strong></span><span class="chevron">${icon('down')}</span></button>${bagButton()}</div>
 <h1 tabindex="-1">YamiCafe</h1><p class="subtitle">A good day starts with a great cup.</p>
 <section class="hero" aria-label="Brew of the day"><div class="hero-copy"><span class="tag">BREW OF THE DAY</span><h2>Your daily<br>little ritual.</h2><p>Oat milk. Bold espresso.<br>Made for slow moments.</p>${button('Try oat latte','try-latte','primary compact','arrow')}</div><div class="hero-picture">${itemImage('hero','Iced oat latte on a cafe table')}</div></section>
-<div class="section-head"><h2>Find your favorite</h2>${button('View all','view-menu','text-button')}</div>${chips(['For you','Matcha','Bakery','Coffee'],state.homeFilter,'home')}<div id="home-results">${homeResults()}</div>`;}
+${coffeeCard()}<div class="section-head"><h2>Find your favorite</h2>${button('View all','view-menu','text-button')}</div>${chips(['For you','Matcha','Bakery','Coffee'],state.homeFilter,'home')}<div id="home-results">${homeResults()}</div>`;}
 function menuResults(){const query=state.query.trim().toLowerCase();const items=products.filter(p=>(state.category==='All'||p.category===state.category)&&(!query||`${p.name} ${p.detail} ${p.category}`.toLowerCase().includes(query)));return `<div class="section-head"><h2>${query?'Search results':'Cafe favorites'}</h2><small>${items.length} ${query?(items.length===1?'match':'matches'):(items.length===1?'pick':'picks')}</small></div>${grid(items)}`;}
-function menu(){return `${heading('The menu','Your daily favorites, made with care.',bagButton())}<label class="search">${icon('search')}<span class="only-reader">Search menu</span><input type="search" id="menu-search" placeholder="Find your next favorite" value="${esc(state.query)}" autocomplete="off"></label>${chips(['All','Coffee','Matcha','Bakery'],state.category,'menu')}<section id="menu-results" class="menu-results" aria-live="polite">${menuResults()}</section>`;}
+function menu(){return `${heading('The menu','Your daily favorites, made with care.',bagButton())}${coffeeCard()}<label class="search">${icon('search')}<span class="only-reader">Search menu</span><input type="search" id="menu-search" placeholder="Find your next favorite" value="${esc(state.query)}" autocomplete="off"></label>${chips(['All','Coffee','Matcha','Bakery'],state.category,'menu')}<section id="menu-results" class="menu-results" aria-live="polite">${menuResults()}</section>`;}
 function rewardRow(p,cost){return `<article class="reward">${itemImage(p.id)}<div><h3>${p.name}</h3><p>${cost} points</p>${state.points>=cost?`<button type="button" class="primary compact" data-reward="${p.id}" aria-label="Redeem ${p.name} for ${cost} points">Redeem</button>`:`<span class="locked">${cost-state.points} points to go</span>`}</div></article>`;}
 function rewards(){const progress=Math.min(100,state.points/3);return `${heading('Rewards','Little sips. Lovely perks.')}<section class="points-card" aria-label="Yami Club points"><div class="points-top"><span class="overline">Yami Club</span><span class="tag">Green member</span></div><div class="point-total">${state.points} <small>points</small></div><p>A little closer to your next treat.</p><div class="progress" role="progressbar" aria-label="Points toward a bakery treat" aria-valuenow="${Math.min(state.points,300)}" aria-valuemin="0" aria-valuemax="300"><span style="width:${progress}%"></span></div><div class="points-foot"><span>${state.points<300?`${300-state.points} points to a bakery treat`:'Bakery treat unlocked'}</span><span>${Math.min(state.points,300)} / 300</span></div></section><h2 class="section-title">A little something for you</h2><div class="reward-list">${rewardRow(products[0],200)}${rewardRow(products[1],300)}</div><p class="note">${icon('gift')} Earn 10 points for every $1 spent.</p>`;}
 const profileRows=[['orders','receipt','Order history'],['payment','card','Payment methods'],['notifications','bell','Notifications'],['help','help','Help & support']];
@@ -97,16 +104,56 @@ function add(id){const p=products.find(p=>p.id===id);if(!p)return;state.cart[id]
 <script>
 const rewardCost={latte:200,croissant:300};
 const locations=['Las Piñas','Alabang'];
-function cartEntries(){return Object.entries(state.cart).map(([key,qty])=>{const free=key.startsWith('reward-');const p=products.find(p=>p.id===(free?key.slice(7):key));return {key,qty,p,free,cents:free?0:p.cents};});}
+const coffeeBasePrice=450, extraShotPrice=100;
+const coffeeOptions={
+  base:[['espresso','Espresso'],['brewed','Brewed coffee']],
+  temperature:[['hot','Hot'],['iced','Iced']],
+  size:[['12','12 oz'],['16','16 oz',50],['20','20 oz',100]],
+  milk:[['whole','Whole milk'],['oat','Oat milk',75],['almond','Almond milk',75],['black','No milk']],
+  flavor:[['plain','No syrup'],['vanilla','Vanilla',50],['caramel','Caramel',50],['hazelnut','Hazelnut',50]]
+};
+const optionText=([,label,cents])=>label+(cents?` +${money(cents)}`:'');
+function coffeeSelect(name,label){return `<label class="coffee-field"><span>${label}</span><select name="${name}">${coffeeOptions[name].map(option=>`<option value="${option[0]}">${optionText(option)}</option>`).join('')}</select></label>`;}
+function coffeeSegments(name,label){return `<fieldset class="coffee-field"><legend>${label}</legend><div class="coffee-segments">${coffeeOptions[name].map(([value,text],i)=>`<label><input type="radio" class="only-reader" name="${name}" value="${value}" ${i===0?'checked':''}><span>${text}</span></label>`).join('')}</div></fieldset>`;}
+function coffeeContent(){return `<p class="sheet-copy coffee-intro">Pick your base, then make it yours.</p><form class="coffee-form" id="coffee-form" autocomplete="off">
+  <div class="coffee-fields">
+    ${coffeeSelect('base','Coffee base')}${coffeeSegments('temperature','Temperature')}
+    ${coffeeSegments('size','Size')}${coffeeSelect('milk','Milk')}
+    ${coffeeSelect('flavor','Flavor')}<div class="coffee-field"><span>Add-on</span><label class="coffee-extra"><span>Extra shot +${money(extraShotPrice)}</span><input type="checkbox" name="shot" value="extra"></label></div>
+  </div>
+  <div class="coffee-footer"><div class="total"><span>Price per cup</span><strong><output id="coffee-price" aria-label="Price per cup">${money(coffeeBasePrice)}</output></strong></div><button type="submit" class="primary wide">Add to bag ${icon('bag')}</button></div>
+</form>`;}
+function coffeeRecipe(form){
+  const data=new FormData(form);
+  const choices=Object.fromEntries(Object.entries(coffeeOptions).map(([name,options])=>[name,options.find(([id])=>id===data.get(name))||options[0]]));
+  const {base,temperature,size,milk,flavor}=choices,shot=data.has('shot');
+  const key='custom-'+Object.values(choices).map(([id])=>id).join('-')+(shot?'-shot':'');
+  const cents=Object.values(choices).reduce((total,[,,extra=0])=>total+extra,coffeeBasePrice+(shot?extraShotPrice:0));
+  const detail=[`${size[1]} ${temperature[1].toLowerCase()} ${base[1].toLowerCase()}`,milk[1],flavor[0]!=='plain'&&`${flavor[1]} syrup`,shot&&'Extra shot'].filter(Boolean).join(' · ');
+  return {key,product:{name:'Custom coffee',detail,cents}};
+}
+function addCustomCoffee(form){
+  if(modal!=='coffee')return;
+  const {key,product}=coffeeRecipe(form);
+  state.customDrinks[key]=product;
+  state.cart[key]=(state.cart[key]||0)+1;
+  updateBag();closeSheet();announce('Custom coffee added to your bag.');
+}
+function cartEntries(){return Object.entries(state.cart).map(([key,qty])=>{
+  const free=key.startsWith('reward-'),custom=Object.hasOwn(state.customDrinks,key);
+  const p=custom?state.customDrinks[key]:products.find(p=>p.id===(free?key.slice(7):key));
+  return {key,qty,p,free,custom,cents:free?0:p.cents};
+});}
 function cartTotal(){return cartEntries().reduce((sum,row)=>sum+row.qty*row.cents,0);}
 function cartContent(){const items=cartEntries();if(!items.length)return '<p class="empty">Your bag is empty. Add a favorite from the menu.</p><div style="margin-top:12px">'+button('Browse the menu','view-menu','primary wide','arrow')+'</div>';
-  const rows=items.map(({key,qty,p,free,cents})=>`<div class="cart-row">${itemImage(p.id)}<div class="cart-info"><strong>${p.name}</strong><small>${free?'Yami Club reward':money(cents*qty)}</small></div><div class="quantity"><button type="button" data-qty="${key}" data-delta="-1" aria-label="Remove one ${p.name}${free?' reward':''}">${icon('minus')}</button><span>${qty}</span>${free?'':`<button type="button" data-qty="${key}" data-delta="1" aria-label="Add one ${p.name}">${icon('plus')}</button>`}</div></div>`).join('');
+  const rows=items.map(({key,qty,p,free,custom,cents})=>`<div class="cart-row">${custom?`<span class="cart-coffee">${icon('coffee')}</span>`:itemImage(p.id)}<div class="cart-info"><strong>${esc(p.name)}</strong>${custom?`<small class="cart-recipe">${esc(p.detail)}</small>`:''}<small>${free?'Yami Club reward':money(cents*qty)}</small></div><div class="quantity"><button type="button" data-qty="${key}" data-delta="-1" aria-label="Remove one ${esc(p.name)}${custom?`, ${esc(p.detail)}`:''}${free?' reward':''}">${icon('minus')}</button><span>${qty}</span>${free?'':`<button type="button" data-qty="${key}" data-delta="1" aria-label="Add one ${esc(p.name)}${custom?`, ${esc(p.detail)}`:''}">${icon('plus')}</button>`}</div></div>`).join('');
   return `<p class="sheet-copy">Pickup at <strong>${state.location}</strong></p><div class="cart-list">${rows}</div><div class="total"><span>Subtotal</span><strong>${money(cartTotal())}</strong></div><p class="note">${icon('help')} Demo only. No payment will be taken.</p>${button('Place demo order','checkout','primary wide','arrow')}`;
 }
 function orderContent(){if(!state.orders.length)return '<p class="empty">No demo orders yet. Try placing a pickup order from your bag.</p>';
-  return [...state.orders].reverse().map(o=>`<article class="order-card"><strong>Order #${o.number} · ${money(o.total)}</strong><p>${o.items.map(({p,qty,free})=>`${qty} × ${p.name}${free?' (reward)':''}`).join(', ')}</p><p>${o.location} · Demo pickup</p></article>`).join('');
+  return [...state.orders].reverse().map(o=>`<article class="order-card"><strong>Order #${o.number} · ${money(o.total)}</strong>${o.items.map(({p,qty,free,custom})=>`<p>${qty} × ${esc(p.name)}${free?' (reward)':''}${custom?`<br>${esc(p.detail)}`:''}</p>`).join('')}<p>${o.location} · Demo pickup</p></article>`).join('');
 }
 const modals={
+ coffee:()=>['Make your own coffee',coffeeContent()],
  bag:()=>['Your bag',cartContent()],
  location:()=>['Choose pickup location',`<p class="sheet-copy">Where would you like to pick up your demo order?</p><div aria-label="Pickup locations">${locations.map((place,i)=>`<button type="button" class="select-row" data-location="${i}" aria-pressed="${state.location===place}">${place}${state.location===place?icon('check'):''}</button>`).join('')}</div>`],
  confirmation:()=>{const o=state.orders.at(-1);return ['Demo order placed',`<p class="sheet-copy">Order <strong>#${o.number}</strong> for pickup at <strong>${o.location}</strong>. ${o.earned?`You earned ${o.earned} Yami points. `:''}No real order was sent.</p>${button('Done','close','primary wide')}`];},
@@ -117,12 +164,12 @@ const modals={
  edit:()=>['Edit profile',`<form id="edit-form" autocomplete="off">${field('display-name','Display name','text','Your name',state.profile.name,'required maxlength="48"')}<p class="auth-hint">Changes are only kept until you refresh.</p><button class="primary wide" type="submit">Save demo profile</button></form>`],
  forgot:()=>['Reset demo password',`<p class="sheet-copy">Try the reset flow with a made-up email. This demo does not send email.</p><form id="reset-form" autocomplete="off">${field('reset-email','Email address','email','you@example.com','','required')}<button class="primary wide" type="submit">Simulate password reset</button></form>`]
 };
-function paintSheet(){const [title,content]=modals[modal]();sheet.innerHTML=`<div class="handle" aria-hidden="true"></div><div class="sheet-header"><h2 id="sheet-title">${title}</h2><button type="button" class="circle" data-action="close" aria-label="Close ${title.toLowerCase()}">${icon('x')}</button></div>${content}`;}
+function paintSheet(){sheet.classList.toggle('coffee-sheet',modal==='coffee');const [title,content]=modals[modal]();sheet.innerHTML=`<div class="handle" aria-hidden="true"></div><div class="sheet-header"><h2 id="sheet-title">${title}</h2><button type="button" class="circle" data-action="close" aria-label="Close ${title.toLowerCase()}">${icon('x')}</button></div>${content}`;}
 function openSheet(which,origin){if(!Object.hasOwn(modals,which))return;if(!modal)returnFocus=origin||document.activeElement;modal=which;paintSheet();sheet.scrollTop=0;layer.hidden=false;viewport.inert=true;bottom.inert=true;phone.classList.add('sheet-open');sheet.focus({preventScroll:true});}
 function closeSheet(restore=true){if(!modal)return;modal=null;layer.hidden=true;viewport.inert=false;bottom.inert=false;phone.classList.remove('sheet-open');if(restore){if(returnFocus?.isConnected)returnFocus.focus({preventScroll:true});else viewport.querySelector('h1')?.focus({preventScroll:true});}returnFocus=null;}
-function changeQty(key,delta){if(!Object.hasOwn(state.cart,key))return;const qty=state.cart[key]+delta;if(qty>0)state.cart[key]=qty;else delete state.cart[key];if(key.startsWith('reward-')&&delta<0){state.points+=rewardCost[key.slice(7)];announce('Reward removed and points returned.');}updateBag();const scroll=sheet.scrollTop;paintSheet();sheet.scrollTop=scroll;(sheet.querySelector(`[data-qty="${key}"][data-delta="${delta}"]`)||sheet.querySelector('[data-action="close"]')).focus({preventScroll:true});}
+function changeQty(key,delta){if(!Object.hasOwn(state.cart,key))return;const qty=state.cart[key]+delta;if(qty>0)state.cart[key]=qty;else{delete state.cart[key];delete state.customDrinks[key];}if(key.startsWith('reward-')&&delta<0){state.points+=rewardCost[key.slice(7)];announce('Reward removed and points returned.');}updateBag();const scroll=sheet.scrollTop;paintSheet();sheet.scrollTop=scroll;(sheet.querySelector(`[data-qty="${key}"][data-delta="${delta}"]`)||sheet.querySelector('[data-action="close"]')).focus({preventScroll:true});}
 function redeem(id){const cost=rewardCost[id],p=products.find(p=>p.id===id);if(!cost||!p||state.points<cost)return;const formerWidth=Math.min(100,state.points/3);state.points-=cost;const key=`reward-${id}`;state.cart[key]=(state.cart[key]||0)+1;const previousScroll=viewport.scrollTop;renderPage(true);viewport.scrollTop=previousScroll;const progress=viewport.querySelector('.progress span');progress.style.width=`${formerWidth}%`;requestAnimationFrame(()=>requestAnimationFrame(()=>{if(progress.isConnected)progress.style.width=`${Math.min(100,state.points/3)}%`;}));announce(`${p.name} redeemed and added to your bag.`);}
-function checkout(){if(!bagCount()||modal!=='bag')return;const total=cartTotal(),earned=Math.floor(total/100)*10;state.orders.push({number:101+state.orders.length,total,items:cartEntries(),location:state.location,earned});state.cart={};state.points+=earned;updateBag();openSheet('confirmation');}
+function checkout(){if(!bagCount()||modal!=='bag')return;const total=cartTotal(),earned=Math.floor(total/100)*10;state.orders.push({number:101+state.orders.length,total,items:cartEntries(),location:state.location,earned});state.cart={};state.customDrinks={};state.points+=earned;updateBag();openSheet('confirmation');}
 function changeFilter(trigger){const {filter,scope}=trigger.dataset;for(const other of viewport.querySelectorAll(`[data-scope="${scope}"]`))other.setAttribute('aria-pressed',String(other===trigger));if(scope==='home'){state.homeFilter=filter;document.querySelector('#home-results').innerHTML=homeResults();}else{state.category=filter;document.querySelector('#menu-results').innerHTML=menuResults();}}
 function viewMenu(){state.category='All';state.query='';if(state.page==='menu'){closeSheet(false);renderPage(true);}else go('menu');}
 function togglePassword(trigger){const input=document.querySelector('#password');const reveal=input.type==='password';input.type=reveal?'text':'password';trigger.setAttribute('aria-label',reveal?'Hide password':'Show password');trigger.setAttribute('aria-pressed',String(reveal));}
@@ -144,10 +191,16 @@ document.addEventListener('click',event=>{
   else if(d.action&&Object.hasOwn(modals,d.action))openSheet(d.action,trigger);
 });
 document.addEventListener('input',event=>{if(event.target.id==='menu-search'){state.query=event.target.value;document.querySelector('#menu-results').innerHTML=menuResults();}});
-document.addEventListener('change',event=>{if(event.target.id==='notification-setting')state.notifications=event.target.checked;});
+document.addEventListener('change',event=>{if(event.target.id==='notification-setting')state.notifications=event.target.checked;
+  if(event.target.form?.id==='coffee-form'){
+    const form=event.target.form;
+    form.querySelector('#coffee-price').value=money(coffeeRecipe(form).product.cents);
+  }});
 document.addEventListener('submit',event=>{
   event.preventDefault();const form=event.target;
-  if(form.id==='auth-form'){
+  if(form.id==='coffee-form'){
+    addCustomCoffee(form);
+  }else if(form.id==='auth-form'){
     const signedUp=state.page==='signup';const name=signedUp?form.elements.namedItem('name').value.trim():'Miguel Yamio';
     if(!name){form.elements.namedItem('name').focus();return;}
     state.profile={name,email:'alex@example.com'};form.reset();go('home');announce(signedUp?'Demo account ready.':'Welcome back to the demo.');
@@ -160,7 +213,7 @@ document.addEventListener('keydown',event=>{
   if(!modal)return;
   if(event.key==='Escape'){event.preventDefault();closeSheet();return;}
   if(event.key!=='Tab')return;
-  const options=[...sheet.querySelectorAll('button:not([disabled]),input:not([disabled]),a[href]')];if(!options.length){event.preventDefault();return;}
+  const options=[...sheet.querySelectorAll('button:not([disabled]),input:not([disabled]),select:not([disabled]),a[href]')];if(!options.length){event.preventDefault();return;}
   const first=options[0],last=options.at(-1);if(event.shiftKey&&(document.activeElement===first||document.activeElement===sheet)){event.preventDefault();last.focus();}else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first.focus();}
 });
 renderPage();
